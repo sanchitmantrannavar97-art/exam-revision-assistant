@@ -1,0 +1,5 @@
+Artificial Intelligence (AI) is a branch of computer science developing systems capable of performing tasks that typically require human intelligence, 
+such as reasoning, learning, perception, and decision-making.
+ It enables machines to simulate human problem-solving, 
+automate tasks, and process data to improve efficiency across industries like healthcare,
+ finance, and manufacturing. 
